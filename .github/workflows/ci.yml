@@ -106,6 +106,7 @@ jobs:
         os: [ubuntu-22.04]
         java: [temurin@8]
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
     steps:
       - name: Checkout current branch (full)
         uses: actions/checkout@v5
@@ -250,6 +251,7 @@ jobs:
         os: [ubuntu-22.04]
         java: [temurin@8]
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
     steps:
       - name: Checkout current branch (full)
         uses: actions/checkout@v5
@@ -285,6 +287,7 @@ jobs:
         os: [ubuntu-22.04]
         java: [temurin@11]
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
     steps:
       - name: Checkout current branch (full)
         uses: actions/checkout@v5
